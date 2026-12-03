@@ -1,3 +1,22 @@
+
+# Olá! 👋 Eu sou estudante de Informática!
+
+🎓 Estudante do Técnico Integrado em Informática no IFRN – Campus Pau dos Ferros.
+
+💻 Tenho interesse em programação e desenvolvimento de software.
+
+🚀 Atualmente estou aprendendo e desenvolvendo projetos para aprimorar minhas habilidades.
+
+📚 Sempre buscando aprender novas tecnologias e evoluir na área da informática.
+
+### 🛠️ Tecnologias e ferramentas
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+
 <h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
 
 ###
